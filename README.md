@@ -1,15 +1,15 @@
-# Expediente M.E. — Feliz cumple, Pupas Dori
+# El club de María Elena
 
-Web de cumpleaños humorística para María Elena, construida con HTML, CSS y JavaScript separados y sin dependencias de build.
+Un rincón para María Elena. Está construido con HTML, CSS y JavaScript, sin dependencias de build.
 
 ## Probar en local
-Abre `index.html` en el navegador. Las imágenes de gatos y las fuentes externas necesitan conexión a internet.
+Abre `index.html` en el navegador para acceder a las celebraciones. Las imágenes externas y las fuentes necesitan conexión a internet.
 
 ## Publicar en GitHub Pages
-1. Sube los cuatro archivos (`index.html`, `styles.css`, `script.js`, `README.md`) a la raíz del repositorio.
+1. Sube el repositorio completo, incluidas las carpetas `pages`, `images`, `styles` y `scripts`.
 2. En GitHub abre **Settings → Pages**.
 3. En **Build and deployment**, selecciona **Deploy from a branch**, rama `main`, carpeta `/(root)` y guarda.
 4. Espera a que finalice el despliegue.
 
 ## Personalización
-Los textos están en `index.html`; los colores, tipografías y estilos en `styles.css`; las interacciones en `script.js`.
+La portada está en `index.html` y las celebraciones en `pages`; los colores, tipografías y estilos están en `styles/styles.css`, y las interacciones del cumpleaños en `scripts/script.js`.
